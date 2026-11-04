@@ -2,8 +2,8 @@
 
 SimLaD is a C++ simulator for fracture and damage in 2D beam‑lattices, accompanied by Python scripts for input generation and post‑processing. It supports underconstrained, critical (Maxwell) and overconstrained lattices, includes bending and axial contributions, and uses a FIRE‑based relaxation scheme to resolve quasi‑static fracture events within a user defined tolerance.
 
-## Experimentally validated code-base
-Assumptions for how topological changes and micro-fractures are carried out given beam stresses, are based on the following two experimental studies. The simulated mechanics were also experimentally validated for Maxwell lattices:
+## Experimental validation
+Assumptions for how topological changes and micro-fractures are carried out given beam stresses, are based on the following two experimental studies. The simulator itself was fully experimentally validated for Maxwell lattices:
 
 [De Waal, L., Chouzouris, M., & Dias, M. A. (2025). Cracking down on fracture to functionalize damage. Physical Review Letters, 135(14), 148202.](https://journals.aps.org/prl/abstract/10.1103/s28l-zbpz)
 
